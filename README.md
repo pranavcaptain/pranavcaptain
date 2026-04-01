@@ -1,16 +1,66 @@
-## Hi there 👋
+# 👋 Hi, I'm PRANAV.M
 
-<!--
-**pranavcaptain/pranavcaptain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Cybersecurity Student | Ethical Hacking Enthusiast  
+📍 Kozhikode, Kerala, India  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+
+- 🎓 Cybersecurity student passionate about ethical hacking  
+- 🔍 Interested in Penetration Testing & Vulnerability Assessment  
+- 🛠️ Learning tools like Nmap, Burp Suite, Metasploit  
+- 🚀 Currently improving my skills through labs like TryHackMe & Hack The Box  
+
+---
+
+## ⚙️ Skills
+
+- 🔎 Network Scanning (Nmap)
+- 🌐 Web Enumeration (Gobuster, Dirsearch)
+- 💉 Basic SQL Injection
+- 🔐 Brute Force Attacks
+- 🐧 Linux Fundamentals
+- 📡 Packet Analysis (Wireshark)
+
+---
+
+## 🧰 Tools I Use
+
+- Kali Linux  
+- Nmap  
+- Burp Suite  
+- Metasploit Framework  
+- Wireshark  
+- Gobuster  
+
+---
+
+## 📂 Projects
+
+### 🔓 Web Exploitation Lab
+- Performed directory brute forcing
+- Discovered hidden endpoints
+- Practiced file upload vulnerabilities
+
+### 🖥️ Network Scanning Project
+- Full port scanning using Nmap
+- Service version detection
+- Identified open ports & vulnerabilities
+
+---
+
+## 🧪 Labs & Practice
+
+- ✅ TryHackMe Rooms Completed  
+- 🔄 Currently working on vulnerable machines  
+- 🧠 Learning privilege escalation  
+
+---
+
+## 📈 Goals
+
+- 🎯 Become a professional Penetration Tester  
+- 🏆 Complete more CTF challenges  
+- 📜 Earn certifications like CEH, eJPT  
+
